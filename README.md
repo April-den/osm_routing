@@ -1,3 +1,5 @@
+## osm_routing
+This project aims to build a light version routing system library. Easy to call and customerize. The core algorithm refered to osrm-backend
 ## Open Source Routing Machine
 
 [![osrm-backend CI](https://github.com/Project-OSRM/osrm-backend/actions/workflows/osrm-backend.yml/badge.svg)](https://github.com/Project-OSRM/osrm-backend/actions/workflows/osrm-backend.yml) [![Discord](https://img.shields.io/discord/1034487840219860992)](https://discord.gg/CpWzBC9G7Z)
